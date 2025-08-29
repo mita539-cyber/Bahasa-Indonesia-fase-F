@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Media Pembelajaran Cerpen</title>
+  <style>
+    /* Reset CSS */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    
+    header {
+      background: linear-gradient(135deg, #4e54c8, #8f94fb);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    
+    h1 {
+      margin-bottom: 1rem;
+      font-size: 2.2rem;
+    }
+    
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    
+    nav button {
+      background-color: rgba(255, 255, 255, 0.2);
+      border: none;
+      color: white;
+      padding: 0.8rem 1.2rem;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+    
+    nav button:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+      transform: translateY(-2px);
+    }
+    
+    main {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+    
+    .page {
+      background-color: white;
+      border-radius: 10px;
+      padding: 2rem;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      margin-bottom: 2rem;
+      animation: fadeIn 0.5s ease;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    h2 {
+      color: #4e54c8;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid #f0f0f0;
+    }
+    
+    ul {
+      list-style-type: none;
+      padding-left: 1rem;
+    }
+    
+    li {
+      margin-bottom: 1rem;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+    
+    li:before {
+      content: "•";
+      color: #4e54c8;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+    
+    strong {
+      color: #4e54c8;
+    }
+    
+    .cerpen-container {
+      background-color: #f9f9f9;
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      border-left: 4px solid #4e54c8;
+    }
+    
+    .cerpen-text {
+      font-style: italic;
+      line-height: 1.8;
+      text-align: justify;
+    }
+    
+    .quiz-question {
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+    }
+    
+    .quiz-options {
+      margin-top: 0.5rem;
+    }
+    
+    .quiz-option {
+      margin: 0.5rem 0;
+    }
+    
+    button {
+      background-color: #4e54c8;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s;
+    }
+    
+    button:hover {
+      background-color: #3a3f99;
+    }
+    
+    #result {
+      margin-top: 1.5rem;
+      font-weight: bold;
+      padding: 1rem;
+      border-radius: 5px;
+      text-align: center;
+    }
+    
+    .correct {
+      background-color: #d4edda;
+      color: #155724;
+    }
+    
+    .incorrect {
+      background-color: #f8d7da;
+      color: #721c24;
+    }
+    
+    footer {
+      text-align: center;
+      padding: 2rem;
+      margin-top: 2rem;
+      background-color: #333;
+      color: white;
+    }
+    
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      nav button {
+        width: 80%;
+        margin-bottom: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Belajar Unsur Intrinsik Cerpen</h1>
+    <nav>
+      <button onclick="showPage('materi')">Materi</button>
+      <button onclick="showPage('contoh')">Contoh</button>
+      <button onclick="showPage('kuis')">Kuis</button>
+      <button onclick="showPage('tentang')">Tentang</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="materi" class="page">
+      <h2>Materi: Unsur Intrinsik Cerpen</h2>
+      <p>Unsur intrinsik adalah unsur-unsur yang membangun karya sastra dari dalam. Berikut adalah unsur-unsur intrinsik dalam cerpen:</p>
+      <ul>
+        <li><strong>Tema:</strong> Ide pokok atau dasar cerita yang menjadi pusat cerita.</li>
+        <li><strong>Tokoh & Penokohan:</strong> Pelaku dalam cerita dan cara pengarang menggambarkan karakter tokoh tersebut.</li>
+        <li><strong>Alur/Plot:</strong> Urutan peristiwa dalam cerita yang memiliki hubungan sebab-akibat.</li>
+        <li><strong>Latar/Setting:</strong> Keterangan mengenai waktu, tempat, dan suasana terjadinya peristiwa dalam cerita.</li>
+        <li><strong>Sudut Pandang:</strong> Posisi pengarang dalam membawakan cerita.</li>
+        <li><strong>Amanat:</strong> Pesan moral yang ingin disampaikan pengarang kepada pembaca.</li>
+        <li><strong>Gaya Bahasa:</strong> Ciri khas pengarang dalam menggunakan bahasa.</li>
+      </ul>
+    </section>
+
+    <section id="contoh" class="page" style="display:none;">
+      <h2>Contoh Cerpen & Unsur Intrinsik</h2>
+      
+      <div class="cerpen-container">
+        <h3>"Pohon Beringin Kenangan"</h3>
+        <div class="cerpen-text">
+          <p>Di bawah pohon beringin tua, Riko duduk termenung. Pandangannya tertuju pada sebuah foto usang yang telah menguning dimakan waktu. Foto itu menggambarkan dirinya dan seorang kakek yang tersenyum bahagia, dengan latar belakang pohon beringin yang sama.</p>
+          <p>"Sudah lima tahun, Kek," bisik Riko lirih. "Lima tahun tanpa kehadiranmu."</p>
+          <p>Angin sore berhembus pelan, menggerakkan daun-daun beringin yang rindang. Riko teringat bagaimana dulu ia dan kakeknya sering menghabiskan waktu di sini. Kakek yang mengajarinya tentang kehidupan, tentang ketulusan, dan tentang arti persahabatan sejati.</p>
+          <p>Kini, di tempat yang sama, Riko merasakan kesendirian. Namun, dari kedalaman hatinya, ia tahu bahwa pelajaran berharga dari kakeknya akan selalu hidup dalam dirinya. Ia pun tersenyum, menyimpan foto itu kembali ke saku bajunya, dan beranjak pergi dengan hati yang lebih ringan.</p>
+        </div>
+      </div>
+      
+      <h3>Unsur Intrinsik dalam Cerpen</h3>
+      <ul>
+        <li><strong>Tema:</strong> Persahabatan, kehilangan, dan kenangan.</li>
+        <li><strong>Tokoh:</strong> Riko (protagonis) dan Kakek (tokoh pendamping).</li>
+        <li><strong>Penokohan:</strong> Riko digambarkan sebagai seseorang yang sentimental dan penyayang, sedangkan Kakek digambarkan sebagai sosok yang bijaksana.</li>
+        <li><strong>Alur:</strong> Alur maju dengan kilas balik (flashback).</li>
+        <li><strong>Latar:</strong> 
+          <ul>
+            <li>Tempat: Di bawah pohon beringin tua</li>
+            <li>Waktu: Sore hari</li>
+            <li>Suasana: Sedih tetapi penuh pengharapan</li>
+          </ul>
+        </li>
+        <li><strong>Sudut Pandang:</strong> Orang ketiga serba tahu.</li>
+        <li><strong>Amanat:</strong> Kenangan dan pelajaran dari orang yang kita sayangi akan selalu hidup dalam diri kita.</li>
+        <li><strong>Gaya Bahasa:</strong> Menggunakan majas metafora dan simbolisme (pohon beringin sebagai simbol kekuatan dan keteguhan).</li>
+      </ul>
+    </section>
+
+    <section id="kuis" class="page" style="display:none;">
+      <h2>Kuis Interaktif</h2>
+      <p>Uji pemahamanmu tentang unsur intrinsik cerpen dengan kuis berikut!</p>
+      
+      <div id="quiz-container">
+        <div class="quiz-question">
+          <p>1. Apa yang dimaksud dengan tema dalam sebuah cerpen?</p>
+          <div class="quiz-options">
+            <div class="quiz-option">
+              <input type="radio" name="q1" id="q1a" value="a">
+              <label for="q1a">a. Tokoh-tokoh yang ada dalam cerita</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q1" id="q1b" value="b">
+              <label for="q1b">b. Ide pokok atau dasar cerita</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q1" id="q1c" value="c">
+              <label for="q1c">c. Waktu dan tempat terjadinya cerita</label>
+            </div>
+          </div>
+        </div>
+        
+        <div class="quiz-question">
+          <p>2. Dalam cerpen "Pohon Beringin Kenangan", bagaimana penokohan Riko?</p>
+          <div class="quiz-options">
+            <div class="quiz-option">
+              <input type="radio" name="q2" id="q2a" value="a">
+              <label for="q2a">a. Pemarah dan egois</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q2" id="q2b" value="b">
+              <label for="q2b">b. Sentimental dan penyayang</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q2" id="q2c" value="c">
+              <label for="q2c">c. Pemberani dan petualang</label>
+            </div>
+          </div>
+        </div>
+        
+        <div class="quiz-question">
+          <p>3. Apa amanat yang dapat diambil dari cerpen "Pohon Beringin Kenangan"?</p>
+          <div class="quiz-options">
+            <div class="quiz-option">
+              <input type="radio" name="q3" id="q3a" value="a">
+              <label for="q3a">a. Pentingnya menanam pohon untuk lingkungan</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q3" id="q3b" value="b">
+              <label for="q3b">b. Kenangan dan pelajaran dari orang terkasih akan selalu hidup dalam diri kita</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q3" id="q3c" value="c">
+              <label for="q3c">c. Kesendirian adalah pilihan terbaik untuk merenung</label>
+            </div>
+          </div>
+        </div>
+        
+        <div class="quiz-question">
+          <p>4. Unsur intrinsik yang berkaitan dengan urutan peristiwa dalam cerita disebut...</p>
+          <div class="quiz-options">
+            <div class="quiz-option">
+              <input type="radio" name="q4" id="q4a" value="a">
+              <label for="q4a">a. Tema</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q4" id="q4b" value="b">
+              <label for="q4b">b. Latar</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q4" id="q4c" value="c">
+              <label for="q4c">c. Alur</label>
+            </div>
+          </div>
+        </div>
+        
+        <div class="quiz-question">
+          <p>5. Dalam cerpen "Pohon Beringin Kenangan", sudut pandang yang digunakan adalah...</p>
+          <div class="quiz-options">
+            <div class="quiz-option">
+              <input type="radio" name="q5" id="q5a" value="a">
+              <label for="q5a">a. Orang pertama</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q5" id="q5b" value="b">
+              <label for="q5b">b. Orang ketiga serba tahu</label>
+            </div>
+            <div class="quiz-option">
+              <input type="radio" name="q5" id="q5c" value="c">
+              <label for="q5c">c. Orang kedua</label>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <button onclick="submitQuiz()">Kirim Jawaban</button>
+      <p id="result"></p>
+    </section>
+
+    <section id="tentang" class="page" style="display:none;">
+      <h2>Tentang Aplikasi</h2>
+      <p>Aplikasi media pembelajaran ini dibuat untuk membantu siswa memahami unsur intrinsik cerpen dengan cara yang interaktif dan menyenangkan.</p>
+      <p>Melalui aplikasi ini, siswa dapat:</p>
+      <ul>
+        <li>Mempelajari materi tentang unsur intrinsik cerpen</li>
+        <li>Melihat contoh penerapan unsur intrinsik dalam sebuah cerpen</li>
+        <li>Menguji pemahaman melalui kuis interaktif</li>
+      </ul>
+      <p>Aplikasi ini ditujukan untuk siswa SMP dan SMA yang ingin memperdalam pemahaman tentang analisis karya sastra, khususnya cerpen.</p>
+      <p>Diharapkan setelah menggunakan media pembelajaran ini, siswa dapat dengan mudah mengidentifikasi dan menganalisis unsur intrinsik dalam berbagai cerpen.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2023 Media Pembelajaran Unsur Intrinsik Cerpen</p>
+  </footer>
+
+  <script>
+    // Fungsi untuk menampilkan halaman yang dipilih
+    function showPage(pageId) {
+      // Sembunyikan semua halaman
+      const pages = document.querySelectorAll('.page');
+      pages.forEach(page => {
+        page.style.display = 'none';
+      });
+      
+      // Tampilkan halaman yang dipilih
+      document.getElementById(pageId).style.display = 'block';
+      
+      // Scroll ke atas
+      window.scrollTo(0, 0);
+    }
+    
+    // Fungsi untuk memeriksa jawaban kuis
+    function submitQuiz() {
+      // Jawaban benar
+      const correctAnswers = {
+        q1: 'b',
+        q2: 'b',
+        q3: 'b',
+        q4: 'c',
+        q5: 'b'
+      };
+      
+      // Hitung skor
+      let score = 0;
+      const totalQuestions = Object.keys(correctAnswers).length;
+      
+      for (let i = 1; i <= totalQuestions; i++) {
+        const selectedOption = document.querySelector(`input[name="q${i}"]:checked`);
+        
+        if (selectedOption) {
+          if (selectedOption.value === correctAnswers[`q${i}`]) {
+            score++;
+          }
+        }
+      }
+      
+      // Tampilkan hasil
+      const resultElement = document.getElementById('result');
+      const percentage = (score / totalQuestions) * 100;
+      
+      resultElement.textContent = `Skor Anda: ${score} dari ${totalQuestions} (${percentage.toFixed(0)}%)`;
+      
+      if (percentage >= 80) {
+        resultElement.className = 'correct';
+        resultElement.textContent += ' - Excellent! Pemahaman Anda tentang unsur intrinsik cerpen sangat baik.';
+      } else if (percentage >= 60) {
+        resultElement.className = 'correct';
+        resultElement.textContent += ' - Bagus! Namun Anda perlu belajar lebih giat lagi.';
+      } else {
+        resultElement.className = 'incorrect';
+        resultElement.textContent += ' - Anda perlu mempelajari kembali materi unsur intrinsik cerpen.';
+      }
+    }
+    
+    // Tampilkan halaman materi secara default saat pertama kali load
+    document.addEventListener('DOMContentLoaded', function() {
+      showPage('materi');
+    });
+  </script>
+</body>
+</html>
